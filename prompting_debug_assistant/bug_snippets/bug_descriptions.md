@@ -1,5 +1,3 @@
-# Bug Snippets Descriptions
-
 ## Bug 1 – bug1.py
 **Intended Behavior**: Return the last `n` items of a given list.  
 **Issue Type**: Off-by-one / loop logic error.  
